@@ -1,9 +1,5 @@
-### To end users including librarians:
+Open Book Collective is a platform that brings together publishers, infrastructure providers, and scholarly libraries committed to working together as a collective to secure the future of book length open access scholarship. While what they do varies, what the members of the collective share are the values of collaboration over competition, and to promoting forms of genuinely open publishing [MORE HERE ON VALUES]. 
 
-[NAME] is a user-friendly, integrated platform to explore, discover, access and support OA monographs from a range of leading OA publishers and infrastructure providers via high-quality integrated metadata and fully searchable catalogues.
-It offers a choice of flexible subscription packages, through which patrons can participate in the governance and maintenance of the platform.
+This platform sits at the core of the collective. It aims to enable a wide range of potential users to understand more easily what different open access book publishers and initiatives do and what their values are. A particular focus is on making it easier for organisations, including scholarly libraries, to support open access. It makes it easier to understand and compare different initiatives, to understand how different initiatives align with the values and needs of different institutions, and easier to subscribe to any membership programmes they offer. 
 
-### To publishers:
-
-[NAME] is a user-friendly, integrated platform to display, promote, catalogue, organize and monetize OA monographs.
-It offers a range of subscription and support packages to patrons; networking opportunities with librarians, institutions, and other end users, and customizable members’ spaces for publishers to promote their catalogues.
+Open Book Collective also provides support to publishers and other initiatives looking to work collectively to address shared concerns. One of the founding members of Open Book Collective is ScholarLed, which is using the platform to explore the potential of a new collective library membership programme. This programme aims to exemplify the potential of collectivisation within open access, by expanding the reach of a group of open access initiatives further than any one could alone. We are keen to support other such groupings and stand ready to provide advice and support to those looking to take similar steps. 
