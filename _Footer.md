@@ -1,0 +1,1 @@
+Work Package 2 | Community-led Open Publishing Infrastructures for Monographs (COPIM) 
