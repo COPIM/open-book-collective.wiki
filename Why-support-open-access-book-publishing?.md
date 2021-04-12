@@ -1,8 +1,8 @@
 # As an institution
-Text
+Open Access publishing benefits academic institutions in multiple ways. In addition to the obvious cost savings for stocking libaries, OA increases the impact and citation of academic outputs. It thus promotes the reputation of both academics and institutions. OA contributes to a fairer and more meritocratic academic playing field, enabling the production and dissemination of high quality outputs from academics across the socioeconomic and geographic spectrums. [something about peer review/quality control? What can we say without being too general/sweeping?]. Moreover, the next Research Excellence Framework will require UK monographs to be made open access in order to be eligible for entry.
 # As a reader
-Text
+OA gives readers access to the fruits of academic research, much of which is publically funded. By supporting projects like the Open Book Collective and COPIM, readers not only gain this access themselves but are supporting the establisment of systems and infrastructures that will sustain OA publishing in the future.
 # As an author
-Text
+Multiple studies have shown that publishing OA increases your citation count, exposure and the measurable impact of your work. In order for monographs to be eligible for the UK REF, they will need to be made OA from the next assessment exercise. There is now an increasing range of reputable OA publishers with prestigious reputations and rigorous peer review processes, including those represented on this platform.
 # As a publisher
 Text
