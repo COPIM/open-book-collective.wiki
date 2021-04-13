@@ -64,4 +64,12 @@ c) Come up with a plan to cover fixed costs of the Collective, break-even point
 * Check with Tom (WP3) to ask about calculations / library
 
 
+## Next steps
 
+1) Iza to draft an initial business plan, then feed back to group
+
+consider different options that the Collective might be able to decide upon 
+
+Business case template available somewhere? COPIM business case to RED; also Martin/Tom might have leads.
+
+Consider selection of services (e.g. reader vs. author), infrastructure, 
