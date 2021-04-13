@@ -20,8 +20,11 @@ a) financial component, fee structure.
       * **Open question**: should we include grant income in the platform subscription fees? 
        * Platform ought not to focus on (compulsory) BPC charges... some of the publishers encourage authors to apply for grant funding to cover for production charges (5000 GBP / authored book). In that sense, it is not a BPC per se, but a voluntary contribution. 
         * Consider the subtleties inherent in membership fees, and actual book production costs - will need to make this transparent. To make clear that becoming a member of the platform does _not_ automatically mean free publication of all future authors from that institution
+
 * **Bigger question**: allocation between individual presses in the ScholarLed consortium. One approach might focus on number of books published, but this in itself raises further questions as how to cover fixed costs, etc.
+
 * Scaling the membership approach: expansion - need to sustain the growing ecosystem, but also keep an eye on rising membership fees so as to balance between increase in number of libraries, and increase in fee 
+
 * annual cycle seems to be preferrable, just to cover volatility aspects and change in stakeholder structure
 
 b) # of books / year - including projections for next 12 months. 
@@ -66,10 +69,10 @@ c) Come up with a plan to cover fixed costs of the Collective, break-even point
 
 ## Next steps
 
-1) Iza to draft an initial business plan, then feed back to group
+Iza to draft an initial business plan, then feed back to group
 
 consider different options that the Collective might be able to decide upon 
 
 Business case template available somewhere? COPIM business case to RED; also Martin/Tom might have leads.
 
-Consider selection of services (e.g. reader vs. author), infrastructure, 
+Consider selection of services (e.g. readership vs. authorship), infrastructure, 
