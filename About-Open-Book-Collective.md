@@ -1,7 +1,10 @@
 # Our mission/aims
 Open Book Collective is a platform for librarians, educational institutions and other users to find Open Access academic monographs. We offer:
+
 ·	integrated metadata on OA books currently available
+
 ·	a user-friendly searchable catalogue to simplify and streamline the process of finding and accessing OA books simplify and streamline the process of finding and accessing OA books
+
 ·	space for leading OA publishers to display their current and forthcoming books and connect with institutions and librarians 
 
 Our mission is to build and maintain an infrastructureinfratructure to support the publication, discovery and distribution of OA monographs via a range of flexible subscription packages, and make it easy for OA monographs to be delivered to libraries.
