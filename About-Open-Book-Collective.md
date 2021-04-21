@@ -1,9 +1,11 @@
 # Our mission/aims
-Open Book Collective is a platform for librarians, educational institutions and other users to find Open Access academic monographs. We offe:
-- integrated metadata on OA books currently available
-- a user-friendly searchable catalogue
-- space for leading OA publishers to display their current and forthcoming books
-Our mission is to build and maintain an infratructure to support the publication, discovery and distribution of OA monographs via a range of flexible subscription packages, and make it easy for OA monographs to be delivered to libraries.
+Open Book Collective is a platform for librarians, educational institutions and other users to find Open Access academic monographs. We offer:
+·	integrated metadata on OA books currently available
+·	a user-friendly searchable catalogue to simplify and streamline the process of finding and accessing OA books simplify and streamline the process of finding and accessing OA books
+·	space for leading OA publishers to display their current and forthcoming books and connect with institutions and librarians 
+
+Our mission is to build and maintain an infrastructureinfratructure to support the publication, discovery and distribution of OA monographs via a range of flexible subscription packages, and make it easy for OA monographs to be delivered to libraries.
+
 # Our values
 Out key values are openess, transparency, accountability to OA stakeholders, and commonality. We believe that academic research should be accessible to as wide a range of readers as possible. We believe in 'scaling small': i.e., supporting small and medium OA publishers to operate through a diverse range of business models, and in networking, diversification and mutual support over centralization and hierarchization. We don't believe there is a single 'right way' to do OA publishing, though we also do not believe it should be a 'poor relation' of paid content that offers less value to end users. We are are always willing to discuss models and options to discuss integrating the Collective with publishers' existing workflows.
 # Our governance
